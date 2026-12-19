@@ -1,0 +1,10 @@
+^D:\ITMO\ALGORITHM\QUICKSORT_FINAL\BUILD\CMAKEFILES\16B1CE5A02E7E84056B03363A9ABCF5C\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/ITMO/ALGORITHM/QuickSort_final -BD:/ITMO/ALGORITHM/QuickSort_final/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/ITMO/ALGORITHM/QuickSort_final/build/QuickSort.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,10 @@
+^D:\ITMO\ALGORITHM\QUICKSORT_FINAL\BUILD\_DEPS\GOOGLETEST-SUBBUILD\CMAKEFILES\22841C350134C7A648618AB5F27BD295\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/ITMO/ALGORITHM/QuickSort_final/build/_deps/googletest-subbuild -BD:/ITMO/ALGORITHM/QuickSort_final/build/_deps/googletest-subbuild --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/ITMO/ALGORITHM/QuickSort_final/build/_deps/googletest-subbuild/googletest-populate.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

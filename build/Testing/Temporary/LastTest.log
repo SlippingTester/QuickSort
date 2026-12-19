@@ -1,0 +1,450 @@
+Start testing: Dec 19 14:52 RTZ 2 (çèìà)
+----------------------------------------------------------
+1/17 Testing: SortTest.Empty
+1/17 Test: SortTest.Empty
+Command: "D:/ITMO/ALGORITHM/QuickSort_final/build/Release/SortTest.exe" "--gtest_filter=SortTest.Empty" "--gtest_also_run_disabled_tests"
+Directory: D:/ITMO/ALGORITHM/QuickSort_final/build
+"SortTest.Empty" start time: Dec 19 14:52 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from D:\ITMO\ALGORITHM\QuickSort_final\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = SortTest.Empty
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SortTest
+[ RUN      ] SortTest.Empty
+[       OK ] SortTest.Empty (0 ms)
+[----------] 1 test from SortTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SortTest.Empty" end time: Dec 19 14:52 RTZ 2 (çèìà)
+"SortTest.Empty" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/17 Testing: SortTest.Single
+2/17 Test: SortTest.Single
+Command: "D:/ITMO/ALGORITHM/QuickSort_final/build/Release/SortTest.exe" "--gtest_filter=SortTest.Single" "--gtest_also_run_disabled_tests"
+Directory: D:/ITMO/ALGORITHM/QuickSort_final/build
+"SortTest.Single" start time: Dec 19 14:52 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from D:\ITMO\ALGORITHM\QuickSort_final\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = SortTest.Single
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SortTest
+[ RUN      ] SortTest.Single
+[       OK ] SortTest.Single (0 ms)
+[----------] 1 test from SortTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SortTest.Single" end time: Dec 19 14:52 RTZ 2 (çèìà)
+"SortTest.Single" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/17 Testing: SortTest.TwoElements
+3/17 Test: SortTest.TwoElements
+Command: "D:/ITMO/ALGORITHM/QuickSort_final/build/Release/SortTest.exe" "--gtest_filter=SortTest.TwoElements" "--gtest_also_run_disabled_tests"
+Directory: D:/ITMO/ALGORITHM/QuickSort_final/build
+"SortTest.TwoElements" start time: Dec 19 14:52 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from D:\ITMO\ALGORITHM\QuickSort_final\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = SortTest.TwoElements
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SortTest
+[ RUN      ] SortTest.TwoElements
+[       OK ] SortTest.TwoElements (0 ms)
+[----------] 1 test from SortTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SortTest.TwoElements" end time: Dec 19 14:52 RTZ 2 (çèìà)
+"SortTest.TwoElements" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/17 Testing: SortTest.Subrange
+4/17 Test: SortTest.Subrange
+Command: "D:/ITMO/ALGORITHM/QuickSort_final/build/Release/SortTest.exe" "--gtest_filter=SortTest.Subrange" "--gtest_also_run_disabled_tests"
+Directory: D:/ITMO/ALGORITHM/QuickSort_final/build
+"SortTest.Subrange" start time: Dec 19 14:52 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from D:\ITMO\ALGORITHM\QuickSort_final\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = SortTest.Subrange
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SortTest
+[ RUN      ] SortTest.Subrange
+[       OK ] SortTest.Subrange (0 ms)
+[----------] 1 test from SortTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SortTest.Subrange" end time: Dec 19 14:52 RTZ 2 (çèìà)
+"SortTest.Subrange" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/17 Testing: SortTest.Descending
+5/17 Test: SortTest.Descending
+Command: "D:/ITMO/ALGORITHM/QuickSort_final/build/Release/SortTest.exe" "--gtest_filter=SortTest.Descending" "--gtest_also_run_disabled_tests"
+Directory: D:/ITMO/ALGORITHM/QuickSort_final/build
+"SortTest.Descending" start time: Dec 19 14:52 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from D:\ITMO\ALGORITHM\QuickSort_final\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = SortTest.Descending
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SortTest
+[ RUN      ] SortTest.Descending
+[       OK ] SortTest.Descending (0 ms)
+[----------] 1 test from SortTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SortTest.Descending" end time: Dec 19 14:52 RTZ 2 (çèìà)
+"SortTest.Descending" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/17 Testing: SortTest.FunctionPointer
+6/17 Test: SortTest.FunctionPointer
+Command: "D:/ITMO/ALGORITHM/QuickSort_final/build/Release/SortTest.exe" "--gtest_filter=SortTest.FunctionPointer" "--gtest_also_run_disabled_tests"
+Directory: D:/ITMO/ALGORITHM/QuickSort_final/build
+"SortTest.FunctionPointer" start time: Dec 19 14:52 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from D:\ITMO\ALGORITHM\QuickSort_final\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = SortTest.FunctionPointer
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SortTest
+[ RUN      ] SortTest.FunctionPointer
+[       OK ] SortTest.FunctionPointer (0 ms)
+[----------] 1 test from SortTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SortTest.FunctionPointer" end time: Dec 19 14:52 RTZ 2 (çèìà)
+"SortTest.FunctionPointer" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/17 Testing: SortTest.Random
+7/17 Test: SortTest.Random
+Command: "D:/ITMO/ALGORITHM/QuickSort_final/build/Release/SortTest.exe" "--gtest_filter=SortTest.Random" "--gtest_also_run_disabled_tests"
+Directory: D:/ITMO/ALGORITHM/QuickSort_final/build
+"SortTest.Random" start time: Dec 19 14:52 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from D:\ITMO\ALGORITHM\QuickSort_final\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = SortTest.Random
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SortTest
+[ RUN      ] SortTest.Random
+[       OK ] SortTest.Random (1 ms)
+[----------] 1 test from SortTest (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SortTest.Random" end time: Dec 19 14:52 RTZ 2 (çèìà)
+"SortTest.Random" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/17 Testing: SortTest.SortedAndReverse
+8/17 Test: SortTest.SortedAndReverse
+Command: "D:/ITMO/ALGORITHM/QuickSort_final/build/Release/SortTest.exe" "--gtest_filter=SortTest.SortedAndReverse" "--gtest_also_run_disabled_tests"
+Directory: D:/ITMO/ALGORITHM/QuickSort_final/build
+"SortTest.SortedAndReverse" start time: Dec 19 14:52 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from D:\ITMO\ALGORITHM\QuickSort_final\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = SortTest.SortedAndReverse
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SortTest
+[ RUN      ] SortTest.SortedAndReverse
+[       OK ] SortTest.SortedAndReverse (0 ms)
+[----------] 1 test from SortTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SortTest.SortedAndReverse" end time: Dec 19 14:52 RTZ 2 (çèìà)
+"SortTest.SortedAndReverse" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/17 Testing: SortTest.EqualAndDuplicates
+9/17 Test: SortTest.EqualAndDuplicates
+Command: "D:/ITMO/ALGORITHM/QuickSort_final/build/Release/SortTest.exe" "--gtest_filter=SortTest.EqualAndDuplicates" "--gtest_also_run_disabled_tests"
+Directory: D:/ITMO/ALGORITHM/QuickSort_final/build
+"SortTest.EqualAndDuplicates" start time: Dec 19 14:52 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from D:\ITMO\ALGORITHM\QuickSort_final\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = SortTest.EqualAndDuplicates
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SortTest
+[ RUN      ] SortTest.EqualAndDuplicates
+[       OK ] SortTest.EqualAndDuplicates (0 ms)
+[----------] 1 test from SortTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SortTest.EqualAndDuplicates" end time: Dec 19 14:52 RTZ 2 (çèìà)
+"SortTest.EqualAndDuplicates" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/17 Testing: SortTest.Strings
+10/17 Test: SortTest.Strings
+Command: "D:/ITMO/ALGORITHM/QuickSort_final/build/Release/SortTest.exe" "--gtest_filter=SortTest.Strings" "--gtest_also_run_disabled_tests"
+Directory: D:/ITMO/ALGORITHM/QuickSort_final/build
+"SortTest.Strings" start time: Dec 19 14:52 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from D:\ITMO\ALGORITHM\QuickSort_final\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = SortTest.Strings
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SortTest
+[ RUN      ] SortTest.Strings
+[       OK ] SortTest.Strings (0 ms)
+[----------] 1 test from SortTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SortTest.Strings" end time: Dec 19 14:52 RTZ 2 (çèìà)
+"SortTest.Strings" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/17 Testing: SortTest.MoveOnly
+11/17 Test: SortTest.MoveOnly
+Command: "D:/ITMO/ALGORITHM/QuickSort_final/build/Release/SortTest.exe" "--gtest_filter=SortTest.MoveOnly" "--gtest_also_run_disabled_tests"
+Directory: D:/ITMO/ALGORITHM/QuickSort_final/build
+"SortTest.MoveOnly" start time: Dec 19 14:52 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from D:\ITMO\ALGORITHM\QuickSort_final\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = SortTest.MoveOnly
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SortTest
+[ RUN      ] SortTest.MoveOnly
+[       OK ] SortTest.MoveOnly (0 ms)
+[----------] 1 test from SortTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SortTest.MoveOnly" end time: Dec 19 14:52 RTZ 2 (çèìà)
+"SortTest.MoveOnly" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/17 Testing: SortTest.ThresholdsAndOrganPipe
+12/17 Test: SortTest.ThresholdsAndOrganPipe
+Command: "D:/ITMO/ALGORITHM/QuickSort_final/build/Release/SortTest.exe" "--gtest_filter=SortTest.ThresholdsAndOrganPipe" "--gtest_also_run_disabled_tests"
+Directory: D:/ITMO/ALGORITHM/QuickSort_final/build
+"SortTest.ThresholdsAndOrganPipe" start time: Dec 19 14:52 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from D:\ITMO\ALGORITHM\QuickSort_final\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = SortTest.ThresholdsAndOrganPipe
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SortTest
+[ RUN      ] SortTest.ThresholdsAndOrganPipe
+[       OK ] SortTest.ThresholdsAndOrganPipe (0 ms)
+[----------] 1 test from SortTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SortTest.ThresholdsAndOrganPipe" end time: Dec 19 14:52 RTZ 2 (çèìà)
+"SortTest.ThresholdsAndOrganPipe" time elapsed: 00:00:00
+----------------------------------------------------------
+
+13/17 Testing: SortTest.PartitionInvariant
+13/17 Test: SortTest.PartitionInvariant
+Command: "D:/ITMO/ALGORITHM/QuickSort_final/build/Release/SortTest.exe" "--gtest_filter=SortTest.PartitionInvariant" "--gtest_also_run_disabled_tests"
+Directory: D:/ITMO/ALGORITHM/QuickSort_final/build
+"SortTest.PartitionInvariant" start time: Dec 19 14:52 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from D:\ITMO\ALGORITHM\QuickSort_final\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = SortTest.PartitionInvariant
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SortTest
+[ RUN      ] SortTest.PartitionInvariant
+[       OK ] SortTest.PartitionInvariant (0 ms)
+[----------] 1 test from SortTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SortTest.PartitionInvariant" end time: Dec 19 14:52 RTZ 2 (çèìà)
+"SortTest.PartitionInvariant" time elapsed: 00:00:00
+----------------------------------------------------------
+
+14/17 Testing: SortTest.DynamicThresholdBoundariesAndLargeArrays
+14/17 Test: SortTest.DynamicThresholdBoundariesAndLargeArrays
+Command: "D:/ITMO/ALGORITHM/QuickSort_final/build/Release/SortTest.exe" "--gtest_filter=SortTest.DynamicThresholdBoundariesAndLargeArrays" "--gtest_also_run_disabled_tests"
+Directory: D:/ITMO/ALGORITHM/QuickSort_final/build
+"SortTest.DynamicThresholdBoundariesAndLargeArrays" start time: Dec 19 14:52 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from D:\ITMO\ALGORITHM\QuickSort_final\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = SortTest.DynamicThresholdBoundariesAndLargeArrays
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SortTest
+[ RUN      ] SortTest.DynamicThresholdBoundariesAndLargeArrays
+[       OK ] SortTest.DynamicThresholdBoundariesAndLargeArrays (659 ms)
+[----------] 1 test from SortTest (659 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (659 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.67 sec
+----------------------------------------------------------
+Test Passed.
+"SortTest.DynamicThresholdBoundariesAndLargeArrays" end time: Dec 19 14:52 RTZ 2 (çèìà)
+"SortTest.DynamicThresholdBoundariesAndLargeArrays" time elapsed: 00:00:00
+----------------------------------------------------------
+
+15/17 Testing: SortTest.MoveOnlyIdentityPreserved
+15/17 Test: SortTest.MoveOnlyIdentityPreserved
+Command: "D:/ITMO/ALGORITHM/QuickSort_final/build/Release/SortTest.exe" "--gtest_filter=SortTest.MoveOnlyIdentityPreserved" "--gtest_also_run_disabled_tests"
+Directory: D:/ITMO/ALGORITHM/QuickSort_final/build
+"SortTest.MoveOnlyIdentityPreserved" start time: Dec 19 14:52 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from D:\ITMO\ALGORITHM\QuickSort_final\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = SortTest.MoveOnlyIdentityPreserved
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SortTest
+[ RUN      ] SortTest.MoveOnlyIdentityPreserved
+[       OK ] SortTest.MoveOnlyIdentityPreserved (0 ms)
+[----------] 1 test from SortTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SortTest.MoveOnlyIdentityPreserved" end time: Dec 19 14:52 RTZ 2 (çèìà)
+"SortTest.MoveOnlyIdentityPreserved" time elapsed: 00:00:00
+----------------------------------------------------------
+
+16/17 Testing: SortTest.StringsAtThresholdBoundaries
+16/17 Test: SortTest.StringsAtThresholdBoundaries
+Command: "D:/ITMO/ALGORITHM/QuickSort_final/build/Release/SortTest.exe" "--gtest_filter=SortTest.StringsAtThresholdBoundaries" "--gtest_also_run_disabled_tests"
+Directory: D:/ITMO/ALGORITHM/QuickSort_final/build
+"SortTest.StringsAtThresholdBoundaries" start time: Dec 19 14:52 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from D:\ITMO\ALGORITHM\QuickSort_final\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = SortTest.StringsAtThresholdBoundaries
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SortTest
+[ RUN      ] SortTest.StringsAtThresholdBoundaries
+[       OK ] SortTest.StringsAtThresholdBoundaries (25 ms)
+[----------] 1 test from SortTest (26 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (26 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"SortTest.StringsAtThresholdBoundaries" end time: Dec 19 14:52 RTZ 2 (çèìà)
+"SortTest.StringsAtThresholdBoundaries" time elapsed: 00:00:00
+----------------------------------------------------------
+
+17/17 Testing: StandaloneCheck
+17/17 Test: StandaloneCheck
+Command: "D:/ITMO/ALGORITHM/QuickSort_final/build/Release/StandaloneCheck.exe"
+Directory: D:/ITMO/ALGORITHM/QuickSort_final/build
+"StandaloneCheck" start time: Dec 19 14:52 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.40 sec
+----------------------------------------------------------
+Test Passed.
+"StandaloneCheck" end time: Dec 19 14:52 RTZ 2 (çèìà)
+"StandaloneCheck" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 19 14:52 RTZ 2 (çèìà)

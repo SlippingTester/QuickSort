@@ -1,0 +1,18 @@
+SortTest.Empty 8 0.00127348
+SortTest.Single 8 0.00121635
+SortTest.TwoElements 8 0.00117457
+SortTest.Subrange 8 0.00114119
+SortTest.Descending 8 0.00133484
+SortTest.FunctionPointer 8 0.0013836
+SortTest.Random 8 0.00145922
+SortTest.SortedAndReverse 8 0.00142496
+SortTest.EqualAndDuplicates 8 0.00123114
+SortTest.Strings 8 0.00145685
+SortTest.MoveOnly 8 0.00138192
+SortTest.ThresholdsAndOrganPipe 8 0.0012663
+SortTest.PartitionInvariant 8 0.00129686
+StandaloneCheck 8 0.0505966
+SortTest.DynamicThresholdBoundariesAndLargeArrays 6 0.111645
+SortTest.MoveOnlyIdentityPreserved 6 0.00172525
+SortTest.StringsAtThresholdBoundaries 4 0.00907028
+---

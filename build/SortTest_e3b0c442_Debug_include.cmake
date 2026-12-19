@@ -1,0 +1,5 @@
+if(EXISTS "D:/ITMO/ALGORITHM/QuickSort_final/build/SortTest_e3b0c442_Debug_tests.cmake")
+  include("D:/ITMO/ALGORITHM/QuickSort_final/build/SortTest_e3b0c442_Debug_tests.cmake")
+else()
+  add_test(SortTest_NOT_BUILT SortTest_NOT_BUILT)
+endif()

@@ -1,0 +1,10 @@
+Версия MSBuild 18.13.1-1.26561.2+ed0dd0e9b для .NET Framework
+
+  SortBenchmark.vcxproj -> D:\ITMO\ALGORITHM\QuickSort_final\build\Debug\SortBenchmark.exe
+  gtest.vcxproj -> D:\ITMO\ALGORITHM\QuickSort_final\build\lib\Debug\gtest.lib
+  gtest_main.vcxproj -> D:\ITMO\ALGORITHM\QuickSort_final\build\lib\Debug\gtest_main.lib
+  SortTest.cpp
+  SortTest.vcxproj -> D:\ITMO\ALGORITHM\QuickSort_final\build\Debug\SortTest.exe
+  StandaloneCheck.vcxproj -> D:\ITMO\ALGORITHM\QuickSort_final\build\Debug\StandaloneCheck.exe
+  gmock.vcxproj -> D:\ITMO\ALGORITHM\QuickSort_final\build\lib\Debug\gmock.lib
+  gmock_main.vcxproj -> D:\ITMO\ALGORITHM\QuickSort_final\build\lib\Debug\gmock_main.lib

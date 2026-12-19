@@ -1,0 +1,62 @@
+-- Building for: Visual Studio 18 2026
+-- Selecting Windows SDK version 10.0.22621.0 to target Windows 10.0.26200.
+-- The CXX compiler identification is MSVC 19.52.37032.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - failed
+-- Check for working CXX compiler: C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx86/x86/cl.exe
+-- Check for working CXX compiler: C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx86/x86/cl.exe - broken
+CMake Error at C:/Program Files/CMake/share/cmake-4.5/Modules/CMakeTestCXXCompiler.cmake:71 (message):
+  The C++ compiler
+
+    "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.52.37025/bin/Hostx86/x86/cl.exe"
+
+  is not able to compile a simple test program.
+
+  It fails with the following output:
+
+    Change Dir: 'D:/ITMO/ALGORITHM/QuickSort_final/build-asan/CMakeFiles/CMakeScratch/TryCompile-dx148s'
+    
+    Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_de749.vcxproj /p:Configuration=Debug /p:Platform=Win32 /p:VisualStudioVersion=18.0 /v:n
+    ╨Т╨╡╤А╤Б╨╕╤П MSBuild 18.13.1-1.26561.2+ed0dd0e9b ╨┤╨╗╤П .NET Framework
+    ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 19.12.2026 14:45:13.
+    
+    ╨Я╤А╨╛╨╡╨║╤В "D:\ITMO\ALGORITHM\QuickSort_final\build-asan\CMakeFiles\CMakeScratch\TryCompile-dx148s\cmTC_de749.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+    PrepareForBuild:
+      ╨б╤В╤А╤Г╨║╤В╤Г╤А╨╕╤А╨╛╨▓╨░╨╜╨╜╤Л╨╣ ╨▓╤Л╨▓╨╛╨┤ ╨▓╨║╨╗╤О╤З╨╡╨╜. ╨д╨╛╤А╨╝╨░╤В╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╨┤╨╕╨░╨│╨╜╨╛╤Б╤В╨╕╨║╨╕ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А╨░ ╨▒╤Г╨┤╨╡╤В ╨╛╤В╤А╨░╨╢╨░╤В╤М ╨╕╨╡╤А╨░╤А╤Е╨╕╤О ╨╛╤И╨╕╨▒╨╛╨║. ╨Я╨╛╨┤╤А╨╛╨▒╨╜╨╡╨╡ ╤Б╨╝. https://aka.ms/cpp/structured-output.
+      ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "D:\ITMO\ALGORITHM\QuickSort_final\build-asan\CMakeFiles\CMakeScratch\TryCompile-dx148s\Debug\".
+      ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_de749.dir\Debug\cmTC_de749.tlog\".
+    InitializeBuildStatus:
+      ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "cmTC_de749.dir\Debug\cmTC_de749.tlog\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
+      ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_de749.dir\Debug\cmTC_de749.tlog\unsuccessfulbuild".
+    ClCompile:
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\bin\HostX86\x86\CL.exe /c /Zi /W1 /WX- /diagnostics:column /fsanitize=address /Od /Ob0 /Oy- /D _MBCS /D _MBCS /D "CMAKE_INTDIR=\"Debug\"" /RTC1 /MDd /Fo"cmTC_de749.dir\Debug\\" /Fd"cmTC_de749.dir\Debug\vc145.pdb" /external:W1 /TP /analyze- /errorReport:queue  /fsanitize=address "D:\ITMO\ALGORITHM\QuickSort_final\build-asan\CMakeFiles\CMakeScratch\TryCompile-dx148s\testCXXCompiler.cxx"
+      Microsoft (R) C/C++ Optimizing Compiler Version 19.52.37032 for x86
+      (C) ╨Ъ╨╛╤А╨┐╨╛╤А╨░╤Ж╨╕╤П ╨Ь╨░╨╣╨║╤А╨╛╤Б╨╛╤Д╤В (Microsoft Corporation).  ╨Т╤Б╨╡ ╨┐╤А╨░╨▓╨░ ╨╖╨░╤Й╨╕╤Й╨╡╨╜╤Л.
+      cl /c /Zi /W1 /WX- /diagnostics:column /fsanitize=address /Od /Ob0 /Oy- /D _MBCS /D _MBCS /D "CMAKE_INTDIR=\"Debug\"" /RTC1 /MDd /Fo"cmTC_de749.dir\Debug\\" /Fd"cmTC_de749.dir\Debug\vc145.pdb" /external:W1 /TP /analyze- /errorReport:queue  /fsanitize=address "D:\ITMO\ALGORITHM\QuickSort_final\build-asan\CMakeFiles\CMakeScratch\TryCompile-dx148s\testCXXCompiler.cxx"
+      testCXXCompiler.cxx
+    Link:
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\bin\HostX86\x86\link.exe /OUT:"D:\ITMO\ALGORITHM\QuickSort_final\build-asan\CMakeFiles\CMakeScratch\TryCompile-dx148s\Debug\cmTC_de749.exe" /INCREMENTAL /ILK:"cmTC_de749.dir\Debug\cmTC_de749.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/ITMO/ALGORITHM/QuickSort_final/build-asan/CMakeFiles/CMakeScratch/TryCompile-dx148s/Debug/cmTC_de749.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/ITMO/ALGORITHM/QuickSort_final/build-asan/CMakeFiles/CMakeScratch/TryCompile-dx148s/Debug/cmTC_de749.lib" /MACHINE:X86 cmTC_de749.dir\Debug\testCXXCompiler.obj
+    LINK : fatal error LNK1104: ╨╜╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨╛╤В╨║╤А╤Л╤В╤М ╤Д╨░╨╣╨╗ "clang_rt.asan_dynamic_runtime_thunk-i386.lib" [D:\ITMO\ALGORITHM\QuickSort_final\build-asan\CMakeFiles\CMakeScratch\TryCompile-dx148s\cmTC_de749.vcxproj]
+    ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "D:\ITMO\ALGORITHM\QuickSort_final\build-asan\CMakeFiles\CMakeScratch\TryCompile-dx148s\cmTC_de749.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) ╤Б ╨╛╤И╨╕╨▒╨║╨╛╨╣.
+    
+    ╨Ю╤И╨╕╨▒╨║╨░ ╤Б╨▒╨╛╤А╨║╨╕.
+    
+    "D:\ITMO\ALGORITHM\QuickSort_final\build-asan\CMakeFiles\CMakeScratch\TryCompile-dx148s\cmTC_de749.vcxproj" (╤Ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) (1) ->
+    (╨ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В Link) -> 
+      LINK : fatal error LNK1104: ╨╜╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨╛╤В╨║╤А╤Л╤В╤М ╤Д╨░╨╣╨╗ "clang_rt.asan_dynamic_runtime_thunk-i386.lib" [D:\ITMO\ALGORITHM\QuickSort_final\build-asan\CMakeFiles\CMakeScratch\TryCompile-dx148s\cmTC_de749.vcxproj]
+    
+        ╨Я╤А╨╡╨┤╤Г╨┐╤А╨╡╨╢╨┤╨╡╨╜╨╕╨╣: 0
+        ╨Ю╤И╨╕╨▒╨╛╨║: 1
+    
+    ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:00.74
+    
+    
+
+
+
+  CMake will not be able to correctly generate this project.
+Call Stack (most recent call first):
+  CMakeLists.txt:2 (project)
+
+
+-- Configuring incomplete, errors occurred!

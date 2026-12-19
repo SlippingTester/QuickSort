@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "D:/ITMO/ALGORITHM/QuickSort_final/build/_deps/googletest-subbuild/CMakeFiles/googletest-populate"
+		},
+		{
+			"file" : "D:/ITMO/ALGORITHM/QuickSort_final/build/_deps/googletest-subbuild/CMakeFiles/22841c350134c7a648618ab5f27bd295/googletest-populate.rule"
+		},
+		{
+			"file" : "D:/ITMO/ALGORITHM/QuickSort_final/build/_deps/googletest-subbuild/CMakeFiles/8ebca83e298c24c2a0bb3ce72258e54b/googletest-populate-complete.rule"
+		},
+		{
+			"file" : "D:/ITMO/ALGORITHM/QuickSort_final/build/_deps/googletest-subbuild/CMakeFiles/d9934ed1727a2b68dd688fbab00d37a3/googletest-populate-build.rule"
+		},
+		{
+			"file" : "D:/ITMO/ALGORITHM/QuickSort_final/build/_deps/googletest-subbuild/CMakeFiles/d9934ed1727a2b68dd688fbab00d37a3/googletest-populate-configure.rule"
+		},
+		{
+			"file" : "D:/ITMO/ALGORITHM/QuickSort_final/build/_deps/googletest-subbuild/CMakeFiles/d9934ed1727a2b68dd688fbab00d37a3/googletest-populate-download.rule"
+		},
+		{
+			"file" : "D:/ITMO/ALGORITHM/QuickSort_final/build/_deps/googletest-subbuild/CMakeFiles/d9934ed1727a2b68dd688fbab00d37a3/googletest-populate-install.rule"
+		},
+		{
+			"file" : "D:/ITMO/ALGORITHM/QuickSort_final/build/_deps/googletest-subbuild/CMakeFiles/d9934ed1727a2b68dd688fbab00d37a3/googletest-populate-mkdir.rule"
+		},
+		{
+			"file" : "D:/ITMO/ALGORITHM/QuickSort_final/build/_deps/googletest-subbuild/CMakeFiles/d9934ed1727a2b68dd688fbab00d37a3/googletest-populate-patch.rule"
+		},
+		{
+			"file" : "D:/ITMO/ALGORITHM/QuickSort_final/build/_deps/googletest-subbuild/CMakeFiles/d9934ed1727a2b68dd688fbab00d37a3/googletest-populate-test.rule"
+		},
+		{
+			"file" : "D:/ITMO/ALGORITHM/QuickSort_final/build/_deps/googletest-subbuild/CMakeFiles/d9934ed1727a2b68dd688fbab00d37a3/googletest-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"googletest-populate"
+		],
+		"name" : "googletest-populate"
+	}
+}

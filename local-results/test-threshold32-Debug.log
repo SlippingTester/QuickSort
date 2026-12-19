@@ -1,0 +1,39 @@
+Test project D:/ITMO/ALGORITHM/QuickSort_final/build
+      Start  1: SortTest.Empty
+ 1/17 Test  #1: SortTest.Empty ......................................   Passed    0.01 sec
+      Start  2: SortTest.Single
+ 2/17 Test  #2: SortTest.Single .....................................   Passed    0.01 sec
+      Start  3: SortTest.TwoElements
+ 3/17 Test  #3: SortTest.TwoElements ................................   Passed    0.01 sec
+      Start  4: SortTest.Subrange
+ 4/17 Test  #4: SortTest.Subrange ...................................   Passed    0.01 sec
+      Start  5: SortTest.Descending
+ 5/17 Test  #5: SortTest.Descending .................................   Passed    0.01 sec
+      Start  6: SortTest.FunctionPointer
+ 6/17 Test  #6: SortTest.FunctionPointer ............................   Passed    0.01 sec
+      Start  7: SortTest.Random
+ 7/17 Test  #7: SortTest.Random .....................................   Passed    0.02 sec
+      Start  8: SortTest.SortedAndReverse
+ 8/17 Test  #8: SortTest.SortedAndReverse ...........................   Passed    0.01 sec
+      Start  9: SortTest.EqualAndDuplicates
+ 9/17 Test  #9: SortTest.EqualAndDuplicates .........................   Passed    0.01 sec
+      Start 10: SortTest.Strings
+10/17 Test #10: SortTest.Strings ....................................   Passed    0.01 sec
+      Start 11: SortTest.MoveOnly
+11/17 Test #11: SortTest.MoveOnly ...................................   Passed    0.01 sec
+      Start 12: SortTest.ThresholdsAndOrganPipe
+12/17 Test #12: SortTest.ThresholdsAndOrganPipe .....................   Passed    0.01 sec
+      Start 13: SortTest.PartitionInvariant
+13/17 Test #13: SortTest.PartitionInvariant .........................   Passed    0.01 sec
+      Start 14: SortTest.DynamicThresholdBoundariesAndLargeArrays
+14/17 Test #14: SortTest.DynamicThresholdBoundariesAndLargeArrays ...   Passed    2.79 sec
+      Start 15: SortTest.MoveOnlyIdentityPreserved
+15/17 Test #15: SortTest.MoveOnlyIdentityPreserved ..................   Passed    0.01 sec
+      Start 16: SortTest.StringsAtThresholdBoundaries
+16/17 Test #16: SortTest.StringsAtThresholdBoundaries ...............   Passed    0.50 sec
+      Start 17: StandaloneCheck
+17/17 Test #17: StandaloneCheck .....................................   Passed    1.11 sec
+
+100% tests passed out of 17
+
+Total Test time (real) =   4.62 sec

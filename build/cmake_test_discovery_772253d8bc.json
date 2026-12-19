@@ -1,0 +1,92 @@
+{
+  "tests": 16,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "SortTest",
+      "tests": 16,
+      "testsuite": [
+        {
+          "name": "Empty",
+          "file": "D:\\ITMO\\ALGORITHM\\QuickSort_final\\tests\\SortTest.cpp",
+          "line": 11
+        },
+        {
+          "name": "Single",
+          "file": "D:\\ITMO\\ALGORITHM\\QuickSort_final\\tests\\SortTest.cpp",
+          "line": 18
+        },
+        {
+          "name": "TwoElements",
+          "file": "D:\\ITMO\\ALGORITHM\\QuickSort_final\\tests\\SortTest.cpp",
+          "line": 24
+        },
+        {
+          "name": "Subrange",
+          "file": "D:\\ITMO\\ALGORITHM\\QuickSort_final\\tests\\SortTest.cpp",
+          "line": 31
+        },
+        {
+          "name": "Descending",
+          "file": "D:\\ITMO\\ALGORITHM\\QuickSort_final\\tests\\SortTest.cpp",
+          "line": 37
+        },
+        {
+          "name": "FunctionPointer",
+          "file": "D:\\ITMO\\ALGORITHM\\QuickSort_final\\tests\\SortTest.cpp",
+          "line": 47
+        },
+        {
+          "name": "Random",
+          "file": "D:\\ITMO\\ALGORITHM\\QuickSort_final\\tests\\SortTest.cpp",
+          "line": 53
+        },
+        {
+          "name": "SortedAndReverse",
+          "file": "D:\\ITMO\\ALGORITHM\\QuickSort_final\\tests\\SortTest.cpp",
+          "line": 68
+        },
+        {
+          "name": "EqualAndDuplicates",
+          "file": "D:\\ITMO\\ALGORITHM\\QuickSort_final\\tests\\SortTest.cpp",
+          "line": 81
+        },
+        {
+          "name": "Strings",
+          "file": "D:\\ITMO\\ALGORITHM\\QuickSort_final\\tests\\SortTest.cpp",
+          "line": 95
+        },
+        {
+          "name": "MoveOnly",
+          "file": "D:\\ITMO\\ALGORITHM\\QuickSort_final\\tests\\SortTest.cpp",
+          "line": 106
+        },
+        {
+          "name": "ThresholdsAndOrganPipe",
+          "file": "D:\\ITMO\\ALGORITHM\\QuickSort_final\\tests\\SortTest.cpp",
+          "line": 118
+        },
+        {
+          "name": "PartitionInvariant",
+          "file": "D:\\ITMO\\ALGORITHM\\QuickSort_final\\tests\\SortTest.cpp",
+          "line": 132
+        },
+        {
+          "name": "DynamicThresholdBoundariesAndLargeArrays",
+          "file": "D:\\ITMO\\ALGORITHM\\QuickSort_final\\tests\\SortTest.cpp",
+          "line": 143
+        },
+        {
+          "name": "MoveOnlyIdentityPreserved",
+          "file": "D:\\ITMO\\ALGORITHM\\QuickSort_final\\tests\\SortTest.cpp",
+          "line": 159
+        },
+        {
+          "name": "StringsAtThresholdBoundaries",
+          "file": "D:\\ITMO\\ALGORITHM\\QuickSort_final\\tests\\SortTest.cpp",
+          "line": 177
+        }
+      ]
+    }
+  ]
+}
